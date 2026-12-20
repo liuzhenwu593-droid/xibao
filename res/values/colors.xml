@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 析宝品牌色（薄荷绿） -->
+    <color name="brand">#0DBE8B</color>
+    <color name="brand_dark">#0AA578</color>
+
+    <!-- 浅色 -->
+    <color name="bg">#EDF3FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_alt">#EEF4FC</color>
+    <color name="stroke">#D7E3F2</color>
+    <color name="text">#10233F</color>
+    <color name="text_sub">#54677F</color>
+    <color name="text_hint">#93A5BB</color>
+
+    <!-- 播放器/遮罩（两套共用） -->
+    <color name="player_bg">#000000</color>
+    <color name="scrim">#A6000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_sub">#B0B0BC</color>
+</resources>

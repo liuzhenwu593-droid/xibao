@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#2EE6A8</color>
+    <color name="brand_dark">#1FC78E</color>
+
+    <!-- 深色 -->
+    <color name="bg">#0D1626</color>
+    <color name="surface">#16233A</color>
+    <color name="surface_alt">#1B2B47</color>
+    <color name="stroke">#2A3D5F</color>
+    <color name="text">#F2F6FF</color>
+    <color name="text_sub">#A9B8D0</color>
+    <color name="text_hint">#7186A6</color>
+
+    <color name="player_bg">#000000</color>
+    <color name="scrim">#A6000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_sub">#B0B0BC</color>
+</resources>
