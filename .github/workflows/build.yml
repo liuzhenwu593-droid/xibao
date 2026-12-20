@@ -40,8 +40,8 @@ jobs:
 
       - name: Install Android SDK packages
         run: |
-          yes | sdkmanager --licenses > /dev/null || true
-          sdkmanager "build-tools;30.0.3" "platforms;android-34"
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;30.0.3" "platforms;android-34"
           echo "$ANDROID_HOME/build-tools/30.0.3" >> "$GITHUB_PATH"
 
       - name: Decode release keystore
